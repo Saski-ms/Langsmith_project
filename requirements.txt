@@ -1,0 +1,5 @@
+dotenv
+langsmith
+langchain-openai
+langchain
+langchain_anthropic
